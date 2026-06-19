@@ -9,4 +9,8 @@ public class Controller {
 	public String testApp() {
 		return "AWS running...";
 	}
+	@GetMapping("/aws/test")
+	public String testCICDPipline() {
+		return "CICD deployeement working....";
+	}
 }
