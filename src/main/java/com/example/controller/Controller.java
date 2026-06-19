@@ -17,4 +17,8 @@ public class Controller {
 	public String test() {
 	    return "Hello CI/CD Version 2";
 	}
+	@GetMapping("/test/3")
+	public String test3() {
+	    return "Hello CI/CD Version 3";
+	}
 }
