@@ -13,4 +13,8 @@ public class Controller {
 	public String testCICDPipline() {
 		return "CICD deployeement working....";
 	}
+	@GetMapping("/test")
+	public String test() {
+	    return "Hello CI/CD Version 2";
+	}
 }
